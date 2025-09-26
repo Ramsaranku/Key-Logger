@@ -1,0 +1,34 @@
+
+Step-by-Step Guide to Create a Telegram Bot Token and Bot ID
+
+1. Open Telegram App:
+   - Download and install Telegram on your phone or desktop if you haven't already.
+   - Log in using your phone number.
+
+2. Start a Chat with BotFather:
+   - In the Telegram search bar, type `@BotFather` and start a chat with it.
+   - BotFather is the official bot that helps you create and manage Telegram bots.
+
+3. Create a New Bot:
+   - Type `/newbot` and send it.
+   - BotFather will ask for a name for your bot (this can be anything, like "My Sample Bot").
+   - Then, it will ask for a username (must be unique and end with "bot", e.g., "samplebot123_bot").
+
+4. Get the Bot Token:
+   - After setting up the username, BotFather will generate and send you a token.
+   - Example: `123456789:ABCdefGhIJKlmNoPQRstuVwxyZ1234567890`
+   - This is your **Bot Token**. Save it securely — it allows access to your bot.
+
+5. Find Your Bot ID (Chat ID):
+   Method 1: Using Bot Token and Telegram API
+   - Send a message to your bot from your Telegram account.
+   - Use this URL in your browser:
+     https://api.telegram.org/bot<YourBotToken>/getUpdates
+   - Replace `<YourBotToken>` with the token received from BotFather.
+   - In the JSON response, look for `"chat": {"id": ...}` — this is your **Bot ID**.
+
+6. Done!
+   - You now have your Bot Token and Bot ID.
+   - You can use them in your scripts or bots for interaction.
+
+Note: Never share your bot token publicly.
